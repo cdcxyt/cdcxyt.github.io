@@ -1,0 +1,32 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "SKKM794R5K.com.cxyt.christmasjigsaw"
+        ],
+        "components": [
+          {
+            "/": "/event/*",
+            "comment": "Christmas Jigsaw App Store In-App Event Universal Links"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "SKKM794R5K.com.cxyt.jigsawcard"
+        ],
+        "components": [
+          {
+            "/": "/jigsawcard",
+            "comment": "Jigsawcard App Store In-App Event Root"
+          },
+          {
+            "/": "/jigsawcard/*",
+            "comment": "Jigsawcard App Store In-App Event Universal Links"
+          }
+        ]
+      }
+    ]
+  }
+}
